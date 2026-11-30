@@ -1,0 +1,80 @@
+:root,
+[data-bs-theme="light"] {
+  --bs-body-bg: #f8fafc;
+  --bs-body-color: #0f172a;
+  --bs-secondary-color: #475569;
+  --bs-border-color: #e2e8f0;
+  --bs-primary: #0f172a;
+  --bs-primary-rgb: 15, 23, 42;
+  --bs-link-color: #0f172a;
+  --bs-link-hover-color: #334155;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  width: 100%;
+  margin: 0;
+}
+
+.btn-primary {
+  --bs-btn-bg: #0f172a;
+  --bs-btn-border-color: #0f172a;
+  --bs-btn-hover-bg: #1e293b;
+  --bs-btn-hover-border-color: #1e293b;
+  --bs-btn-active-bg: #020617;
+  --bs-btn-active-border-color: #020617;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #0f172a;
+  --bs-btn-border-color: #cbd5e1;
+  --bs-btn-hover-bg: #0f172a;
+  --bs-btn-hover-border-color: #0f172a;
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-active-bg: #020617;
+  --bs-btn-active-border-color: #020617;
+}
+
+.carousel-project-img {
+  aspect-ratio: 2 / 1;
+  min-height: 280px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.carousel-caption-gradient {
+  background: linear-gradient(
+    to top,
+    rgba(15, 23, 42, 0.92) 0%,
+    rgba(15, 23, 42, 0.6) 60%,
+    transparent 100%
+  );
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.project-card-img {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.project-card {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+}
+
+.project-placeholder {
+  border-style: dashed !important;
+  background-color: #f1f5f9;
+}
