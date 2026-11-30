@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>INFO1V — Perfil Profissional do Futuro | Autoria Web</title>
+    <meta
+      name="description"
+      content="Apresentação dos portfólios digitais criados pelos estudantes da turma INFO1V na disciplina de Autoria Web."
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./styles/styles.css" />
+  </head>
+
+  <body id="topo" class="w-100">
+    <header class="sticky-top w-100 bg-white border-bottom">
+      <nav
+        class="navbar navbar-expand-lg w-100"
+        aria-label="Navegação principal"
+      >
+        <div class="container-fluid px-4 px-lg-5">
+          <a
+            class="navbar-brand fw-bold d-flex align-items-center gap-2"
+            href="#topo"
+          >
+            <span>INFO1V</span>
+            <span class="badge rounded-pill text-bg-dark fw-normal"
+              >Autoria Web</span
+            >
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Alternar navegação"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-center gap-lg-3">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#topo"
+                  >Início</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#destaques">Destaques</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#sobre">Sobre</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#projetos">Projetos</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="py-5 bg-white border-bottom">
+        <div class="container py-lg-4 text-center">
+          <div class="row justify-content-center">
+            <div class="col-lg-8">
+              <span
+                class="badge rounded-pill bg-light text-secondary border px-3 py-2 mb-3"
+              >
+                INFO1V • Autoria Web
+              </span>
+              <h1 class="display-5 fw-bold mb-3">
+                Perfil Profissional do Futuro
+              </h1>
+              <p class="lead text-body-secondary mb-4">
+                Portfólios digitais desenvolvidos pelos alunos da turma INFO1V.
+              </p>
+
+              <div class="d-flex flex-wrap justify-content-center gap-2">
+                <a href="#projetos" class="btn btn-primary rounded-pill px-4">
+                  Explorar projetos
+                </a>
+                <a
+                  href="#sobre"
+                  class="btn btn-outline-primary rounded-pill px-4"
+                >
+                  Sobre o projeto
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="destaques" class="py-5">
+        <div class="container text-center">
+          <div class="row justify-content-center mb-4">
+            <div class="col-lg-8">
+              <h2 class="h3 fw-bold mb-2">Destaques</h2>
+              <p class="text-body-secondary mb-0">
+                Prévia visual das páginas desenvolvidas pelos alunos.
+              </p>
+            </div>
+          </div>
+
+          <div class="row justify-content-center">
+            <div class="col-lg-10">
+              <div
+                id="carouselProjetos"
+                class="carousel slide rounded-4 overflow-hidden border shadow-sm bg-white"
+                data-bs-ride="carousel"
+              >
+                <div class="carousel-indicators">
+                  <button
+                    type="button"
+                    data-bs-target="#carouselProjetos"
+                    data-bs-slide-to="0"
+                    class="active"
+                    aria-current="true"
+                    aria-label="Projeto de Caio Victor"
+                  ></button>
+                  <button
+                    type="button"
+                    data-bs-target="#carouselProjetos"
+                    data-bs-slide-to="1"
+                    aria-label="Projeto de Ithauany Vitória"
+                  ></button>
+                  <!-- Novo indicador: incrementar data-bs-slide-to
+                  <button
+                    type="button"
+                    data-bs-target="#carouselProjetos"
+                    data-bs-slide-to="2"
+                    aria-label="Projeto de Nome do Aluno"
+                  ></button>
+                  -->
+                </div>
+
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img
+                      src="./images/caio_victor.png"
+                      class="d-block w-100 carousel-project-img"
+                      alt="Captura de tela do portfólio de Caio Victor"
+                    />
+                    <div
+                      class="carousel-caption carousel-caption-gradient text-center px-4 pb-4 pb-md-5 pt-4 pt-md-5"
+                    >
+                      <span class="badge rounded-pill text-bg-light mb-2"
+                        >Tecnologia</span
+                      >
+                      <h3 class="h4 fw-bold text-white mb-1">Caio Victor</h3>
+                      <p class="text-white-50 small mb-3">
+                        Engenheiro de Software | Desenvolvedor Full Stack
+                      </p>
+                      <a
+                        href="#"
+                        class="btn btn-light btn-sm rounded-pill fw-medium px-3"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Acessar site ↗
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="carousel-item">
+                    <img
+                      src="./images/ithauany.png"
+                      class="d-block w-100 carousel-project-img"
+                      alt="Captura de tela do portfólio de Ithauany Vitória"
+                    />
+                    <div
+                      class="carousel-caption carousel-caption-gradient text-center px-4 pb-4 pb-md-5 pt-4 pt-md-5"
+                    >
+                      <span class="badge rounded-pill text-bg-light mb-2"
+                        >Saúde</span
+                      >
+                      <h3 class="h4 fw-bold text-white mb-1">
+                        Ithauany Vitória
+                      </h3>
+                      <p class="text-white-50 small mb-3">Médica</p>
+                      <a
+                        href="#"
+                        class="btn btn-light btn-sm rounded-pill fw-medium px-3"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Acessar site ↗
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- Modelo de slide
+                  <div class="carousel-item">
+                    <img
+                      src="./images/aluno.png"
+                      class="d-block w-100 carousel-project-img"
+                      alt="Captura de tela do portfólio de Nome do Aluno"
+                    />
+                    <div class="carousel-caption carousel-caption-gradient text-center px-4 pb-4 pb-md-5 pt-4 pt-md-5">
+                      <span class="badge rounded-pill text-bg-light mb-2">Área</span>
+                      <h3 class="h4 fw-bold text-white mb-1">Nome do Aluno</h3>
+                      <p class="text-white-50 small mb-3">Profissão projetada</p>
+                      <a
+                        href="https://link-do-projeto"
+                        class="btn btn-light btn-sm rounded-pill fw-medium px-3"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Acessar site ↗
+                      </a>
+                    </div>
+                  </div>
+                  -->
+                </div>
+
+                <button
+                  class="carousel-control-prev"
+                  type="button"
+                  data-bs-target="#carouselProjetos"
+                  data-bs-slide="prev"
+                >
+                  <span
+                    class="bg-dark bg-opacity-75 rounded-circle d-inline-flex align-items-center justify-content-center p-3"
+                    aria-hidden="true"
+                  >
+                    <span class="carousel-control-prev-icon"></span>
+                  </span>
+                  <span class="visually-hidden">Anterior</span>
+                </button>
+
+                <button
+                  class="carousel-control-next"
+                  type="button"
+                  data-bs-target="#carouselProjetos"
+                  data-bs-slide="next"
+                >
+                  <span
+                    class="bg-dark bg-opacity-75 rounded-circle d-inline-flex align-items-center justify-content-center p-3"
+                    aria-hidden="true"
+                  >
+                    <span class="carousel-control-next-icon"></span>
+                  </span>
+                  <span class="visually-hidden">Próximo</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="py-5 bg-white border-top border-bottom">
+        <div class="container text-center">
+          <div class="row justify-content-center mb-4">
+            <div class="col-lg-8">
+              <h2 class="h3 fw-bold mb-3">Sobre o projeto</h2>
+              <p class="text-body-secondary mb-3">
+                O <strong>Perfil Profissional do Futuro</strong> reúne os sites
+                produzidos pelos estudantes da turma INFO1V em um projeto
+                interdisciplinar entre <strong>Autoria Web</strong> e
+                <strong>Português</strong>.
+              </p>
+              <p class="text-body-secondary mb-0">
+                Cada portfólio funciona como um cartão de visitas digital,
+                projetando a carreira que o aluno deseja seguir com páginas
+                estruturadas em HTML e CSS e textos voltados ao mercado de
+                trabalho.
+              </p>
+            </div>
+          </div>
+
+          <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center">
+            <div class="col">
+              <div class="card h-100 border rounded-4 p-4 bg-body">
+                <h3 class="h6 fw-semibold mb-2">Cartão de Visitas Digital</h3>
+                <p class="small text-body-secondary mb-0">
+                  Cada site apresenta o perfil, as competências e a trajetória
+                  projetada pelo estudante para sua futura área de atuação.
+                </p>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100 border rounded-4 p-4 bg-body">
+                <h3 class="h6 fw-semibold mb-2">Construção Web</h3>
+                <p class="small text-body-secondary mb-0">
+                  Páginas desenvolvidas com HTML e CSS, com navegação entre
+                  seções, layout organizado e formulário de contato.
+                </p>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100 border rounded-4 p-4 bg-body">
+                <h3 class="h6 fw-semibold mb-2">Comunicação Profissional</h3>
+                <p class="small text-body-secondary mb-0">
+                  Textos trabalhados em conjunto com a disciplina de Português
+                  para apresentar cada carreira com clareza.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projetos" class="py-5">
+        <div class="container text-center">
+          <div class="row justify-content-center mb-4">
+            <div class="col-lg-8">
+              <h2 class="h3 fw-bold mb-2">Projetos dos alunos</h2>
+              <p class="text-body-secondary mb-3">
+                Acesse os sites publicados para explorar o trabalho completo de
+                cada estudante.
+              </p>
+              <span
+                class="badge rounded-pill bg-white text-secondary border px-3 py-2"
+              >
+                2 projetos publicados
+              </span>
+            </div>
+          </div>
+
+          <div class="row row-cols-1 row-cols-md-2 g-4 justify-content-center">
+            <div class="col">
+              <article
+                class="card h-100 border shadow-sm rounded-4 overflow-hidden bg-white project-card"
+              >
+                <img
+                  src="./images/caio_victor.png"
+                  class="card-img-top project-card-img border-bottom"
+                  alt="Captura de tela do site de Caio Victor"
+                />
+                <div
+                  class="card-body d-flex flex-column align-items-center text-center p-4"
+                >
+                  <span
+                    class="badge rounded-pill bg-light text-secondary border mb-2"
+                  >
+                    Tecnologia
+                  </span>
+                  <h3 class="h5 card-title fw-semibold mb-1">Caio Victor</h3>
+                  <p class="text-body-secondary small mb-3">
+                    Engenheiro de Software • Full Stack
+                  </p>
+                  <p class="card-text small text-body-secondary mb-4">
+                    Portfólio voltado ao desenvolvimento de software,
+                    arquitetura de sistemas e soluções digitais.
+                  </p>
+                  <div class="mt-auto w-100">
+                    <!-- Atualizar href com o link do aluno -->
+                    <a
+                      href="#"
+                      class="btn btn-outline-primary rounded-pill w-100"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Visitar projeto ↗
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col">
+              <article
+                class="card h-100 border shadow-sm rounded-4 overflow-hidden bg-white project-card"
+              >
+                <img
+                  src="./images/ithauany.png"
+                  class="card-img-top project-card-img border-bottom"
+                  alt="Captura de tela do site de Ithauany Vitória"
+                />
+                <div
+                  class="card-body d-flex flex-column align-items-center text-center p-4"
+                >
+                  <span
+                    class="badge rounded-pill bg-light text-secondary border mb-2"
+                  >
+                    Saúde
+                  </span>
+                  <h3 class="h5 card-title fw-semibold mb-1">
+                    Ithauany Vitória
+                  </h3>
+                  <p class="text-body-secondary small mb-3">Médica</p>
+                  <p class="card-text small text-body-secondary mb-4">
+                    Apresentação profissional na área médica com trajetória,
+                    experiências e formulário de contato.
+                  </p>
+                  <div class="mt-auto w-100">
+                    <a
+                      href="#"
+                      class="btn btn-outline-primary rounded-pill w-100"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Visitar projeto ↗
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Modelo de projeto
+            <div class="col">
+              <article class="card h-100 border shadow-sm rounded-4 overflow-hidden bg-white project-card">
+                <img
+                  src="./images/aluno.png"
+                  class="card-img-top project-card-img border-bottom"
+                  alt="Captura de tela do site de Nome do Aluno"
+                />
+                <div class="card-body d-flex flex-column align-items-center text-center p-4">
+                  <span class="badge rounded-pill bg-light text-secondary border mb-2">
+                    Área
+                  </span>
+                  <h3 class="h5 card-title fw-semibold mb-1">Nome do Aluno</h3>
+                  <p class="text-body-secondary small mb-3">Profissão projetada</p>
+                  <p class="card-text small text-body-secondary mb-4">
+                    Breve descrição do perfil profissional apresentado pelo estudante.
+                  </p>
+                  <div class="mt-auto w-100">
+                    <a
+                      href="https://link-do-projeto"
+                      class="btn btn-outline-primary rounded-pill w-100"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Visitar projeto ↗
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            -->
+
+            <div class="col-12">
+              <div
+                class="card border project-placeholder rounded-4 p-4 text-center"
+              >
+                <div class="py-2">
+                  <span class="badge rounded-pill text-bg-secondary mb-2"
+                    >Em breve</span
+                  >
+                  <h3 class="h6 fw-semibold mb-1">Mais projetos da turma</h3>
+                  <p class="small text-body-secondary mb-0">
+                    Novos portfólios da turma INFO1V serão adicionados aqui.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="w-100 py-4 bg-white border-top">
+      <div
+        class="container-fluid px-4 px-lg-5 text-center small text-body-secondary"
+      >
+        <p class="mb-1">
+          INFO1V • Autoria Web &amp; Português — Perfil Profissional do Futuro
+          (2026)
+        </p>
+        <a href="#topo" class="link-secondary text-decoration-none"
+          >Voltar ao topo ↑</a
+        >
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
